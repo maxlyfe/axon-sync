@@ -1,4 +1,4 @@
-Fluxo Inventory - Multi Hotel
+Axon Sync
 Um sistema de gestão de inventário e compras (ERP) completo, projetado para otimizar as operações de uma rede de hotéis.
 
 📖 Sobre o Projeto
@@ -93,8 +93,8 @@ Clone o repositório:
 
 Bash
 
-git clone https://github.com/maxlyfe/fluxo-inventory-multi-hotel.git
-cd fluxo-inventory-multi-hotel
+git clone https://github.com/maxlyfe/axon-sync
+cd axon sync
 Instale as dependências:
 
 Bash
